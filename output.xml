@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mywebstore>
-	<created_at>2026-12-03 16:05</created_at>
+	<created_at>2026-12-03 16:46</created_at>
 	<product>
 		<ID>31023</ID>
 		<Barcode>5201261231843</Barcode>
@@ -247,7 +247,7 @@
 		<MPN>0838</MPN>
 		<Weight>1.5 kg</Weight>
 		<Description>Αναψυκτικό με γεύση πορτοκάλι, ανθρακικό και χωρίς συντηρητικά.Το 1927 η εταιρεία Κλιάφα ξεκίνησε στα Τρίκαλα  την παραγωγή αναψυκτικών. Από τότε μέχρι σήμερα, συνεχίζει την παραγωγή ποιοτικών προϊόντων, συνδυάζοντας την οικογενειακή παράδοση και τις τεχνολογικές καινοτομίες.</Description>
-		<Quantity>2929</Quantity>
+		<Quantity>2923</Quantity>
 	</product>
 	<product>
 		<ID>11012</ID>
@@ -552,7 +552,7 @@
 		<MPN>0272</MPN>
 		<Weight>1.5 kg</Weight>
 		<Description>Η κλασσική Coca Cola Zero χωρίς ζάχαρη, ιδανικά σερβίρεται παγωμένη για μέγιστη απόλαυση.</Description>
-		<Quantity>1221</Quantity>
+		<Quantity>1215</Quantity>
 	</product>
 	<product>
 		<ID>12012</ID>
@@ -1733,7 +1733,7 @@
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>1305</MPN>
 		<Description>Συστατικά: Φυσικό Μεταλλικό Νερό.  Συνθήκες Διατήρησης: Διατηρείται σε ξηρό και δροσερό μέρος.  Ειδικά Χαρακτηριστικά Προϊόντος:      Κατιόντα (mg/l): Ca² + 100     Mg 2+ 1,83     Na + 2,82     K + 0,52     NH 4 +     Ανιόντα (mg/l): HCO 3 - 281     Cl - 8,26     SO 4 2- 12,9     NO 3 - 8,65     NO 2 -     pH 7,4     Αγωγιμότητα: 478μS/cm (25°C)     Στερεό Υπόλειμμα: 296mg/I     Ολικά Διαλυμένα Στερεά: 296mg/I     Σκληρότητα: 257mg/l (ως CaCO 3)  Στοιχεία Προμηθευτή: Ηπειρωτική Βιομηχανία Εμφιαλώσεων ΑΕ, Χατζή Πελλερέν 2, ΤΚ: 45221 Ιωάννινα, Τηλ: 2651061951</Description>
-		<Quantity>1593</Quantity>
+		<Quantity>1591</Quantity>
 	</product>
 	<product>
 		<ID>20202</ID>
@@ -1801,7 +1801,7 @@
 		<Manufacturer>ΙΟΛΗ</Manufacturer>
 		<MPN>130701</MPN>
 		<Description>Αναβλύζει στους πρόποδες της οροσειράς Οίτης και εμφιαλώνεται κατευθείαν στην πηγή, χωρίς να υφίσταται κανενός είδους επεξεργασία ή επέμβαση στη σύστασή του. Ιδανικά ισορροπημένο και εμπλουτισμένο από την φύση με πολύτιμα στοιχεία απαραίτητα για την σωστή λειτουργία του ανθρώπινου οργανισμού. Αγνό, Εύγευστο και Πολύτιμο, ξεχωρίζει για τον σύγχρονο χαρακτήρα, την μοναδική του ποιότητα και αποτελεί ιδανική επιλογή για ευεξία και ισορροπία σώματος και πνεύματος.</Description>
-		<Quantity>1631</Quantity>
+		<Quantity>1630</Quantity>
 	</product>
 	<product>
 		<ID>20403</ID>
@@ -1886,7 +1886,7 @@
 		<Manufacturer>Κωστηλάτα</Manufacturer>
 		<MPN>ΝΕ-20703</MPN>
 		<Description>Οι "Πηγές Κωστηλάτας" είναι φυσικό μεταλλικό νερό που εμφιαλώνεται σε υψόμετρο 1.450 μέτρων στα Αθαμανικά Όρη της Άρτας. Διακρίνεται για την υψηλή του ποιότητα, τη χαμηλή του περιεκτικότητα σε νάτριο και άλατα, καθώς και για την πλούσια περιεκτικότητά του σε ασβέστιο και μαγνήσιο, γεγονός που το καθιστά ιδανικό για δίαιτες χαμηλές σε νάτριο και κατάλληλο για την καρδιαγγειακή λειτουργία.</Description>
-		<Quantity>1033</Quantity>
+		<Quantity>1031</Quantity>
 	</product>
 	<product>
 		<ID>21501011</ID>
@@ -3424,7 +3424,7 @@
 		<Manufacturer>LA TOUR MELAS</Manufacturer>
 		<MPN>1527</MPN>
 		<Description>Το "Idylle D' Achinos"  αποτελεί μία από τις καινούργιες δημιουργίες του οινοποιείου La Tour Melas.</Description>
-		<Quantity>118</Quantity>
+		<Quantity>117</Quantity>
 	</product>
 	<product>
 		<ID>47105103</ID>
@@ -3458,7 +3458,7 @@
 		<Manufacturer>Κτήμα Κώστα Λαζαρίδη</Manufacturer>
 		<MPN>47105-202</MPN>
 		<Description>Καθαρό ωχρό του σολομού. Μύτη με εκφραστικά αρώματα κόκκινων φρούτων όπως φράουλα και raspberry μαζί με μια αίσθηση φρεσκάδας που μοιάζει με ξύσμα λεμονιού και καραμέλα. Στο στόμα ελαφρύ, δροσιστικό, τραγανό, ότι ακριβώς θα περίμενες βλέποντας το σερβιρισμένο στο ποτήρι. Θα μπορούσε να αποτελέσει μια πραγματική εξαιρετική εναλλακτική σε όσους αγαπούν τις ροζέ Προβηγκίες, αλλά από μόνο του και χωρίς σύγκριση είναι ένα απολαυστικό ροζέ κρασί.</Description>
-		<Quantity>96</Quantity>
+		<Quantity>94</Quantity>
 	</product>
 	<product>
 		<ID>47105301</ID>
@@ -4358,7 +4358,7 @@
 		<MPN>0970</MPN>
 		<Weight>0.2 kg</Weight>
 		<Description>Αρωματισμένο τσίπουρο της οικογένειας Αποστολάκη​ με γλυκάνισο και βότανα από τα βουνά του Πηλίου. Συνοδεύει παραδοσιακούς μεζέδες και θαλασσινά πιάτα.</Description>
-		<Quantity>353</Quantity>
+		<Quantity>348</Quantity>
 	</product>
 	<product>
 		<ID>52104</ID>
@@ -4430,7 +4430,7 @@
 		<MPN>0722</MPN>
 		<Weight>0.2 kg</Weight>
 		<Description>Το Τσίπουρο της Οικογένειας Αποστολάκη χωρίς γλυκάνισο αποστάζεται αποκλειστικά από στέμφυλα της ποικιλίας Μοσχάτο. Χαρακτηρίζεται για την ελαφριά του γεύση και το πλούσιο άρωμα του.</Description>
-		<Quantity>2828</Quantity>
+		<Quantity>2823</Quantity>
 	</product>
 	<product>
 		<ID>52154</ID>
@@ -7544,7 +7544,7 @@
 		<Manufacturer>Ι&amp;Β</Manufacturer>
 		<MPN>ΦΡΟΝΤ-80080</MPN>
 		<Description>Περιγραφή  Αλκοολούχος λοσιόν I&amp;B 95° με μετουσιωμένη αιθυλική αλκοόλη, κατάλληλη για την καθημερινή προσωπική υγιεινή και περιποίηση.  Χρησιμοποιείται ως ήπιο αντισηπτικό και είναι κατάλληλη για εντριβές και καθαρισμό προσώπου και χεριών. Η ειδική σύνθεσή της είναι σχεδιασμένη ώστε να μην ξηραίνει το δέρμα κατά τη χρήση.  Χαρακτηριστικά:  Μάρκα: I&amp;B Τύπος: Αλκοολούχος λοσιόν Περιεκτικότητα αλκοόλης: 95° Περιεχόμενο: 430 ml Περιέχει μετουσιωμένη αιθυλική αλκοόλη Κατάλληλη για εντριβές Κατάλληλη για καθαρισμό προσώπου και χεριών Ήπια αντισηπτική δράση Δεν ξηραίνει το δέρμα</Description>
-		<Quantity>1662</Quantity>
+		<Quantity>1661</Quantity>
 	</product>
 	<product>
 		<ID>64162</ID>
@@ -7851,7 +7851,7 @@
 		<Manufacturer>PAPOUTSANIS</Manufacturer>
 		<MPN>1015</MPN>
 		<Description>Σαπούνι της Papoutsanis με καθαριστική δράση που διασφαλίζει τη σωστή υγιεινή της επιδερμίδας.</Description>
-		<Quantity>1</Quantity>
+		<Quantity>0</Quantity>
 	</product>
 	<product>
 		<ID>65522</ID>
@@ -11632,11 +11632,29 @@
 		<VAT>24</VAT>
 		<Price>1.028952</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
-		<Category_Path>Σπίτι - Κήπος Απωθητικά &amp; Παγίδες&gt; Εντομοκτόνα &amp; Εντομοαπωθητικά Χώρου</Category_Path>
+		<Category_Path>Απωθητικά &amp; Παγίδες &gt; Παγίδες Ζώων</Category_Path>
 		<Manufacturer>Viosarp</Manufacturer>
 		<MPN>VC469</MPN>
 		<Description>Κόλλα σε πιατάκι για κατσαρίδες, οι οποίες περνώντας από το σημείο εφαρμογής παγιδεύονται, με αποτέλεσμα την εξολόθρευσή τους.</Description>
 		<Quantity>155</Quantity>
+	</product>
+	<product>
+		<ID>749311103</ID>
+		<Barcode>5206753009023</Barcode>
+		<Name>VIOSARP Κολλητική Παγίδα για Ποντίκια και Αρουραίους σε Φύλλο, Έτοιμη για Χρήση, με Ισχυρή Κολλητική Επιφάνεια, για Εσωτερικούς Χώρους, 31 x 16 cm VC710</Name>
+		<Product_Link>https://www.skroutz.gr/s/17483613/Viosarp-Pagida-Kollas.html?product_id=34204927&amp;sponsored=listing</Product_Link>
+		<Image_Link>https://d.scdn.gr/images/sku_main_images/017483/17483613/xlarge_20190225132310_pontikopagida_me_kolla_1tmch.jpeg</Image_Link>
+		<Additional>https://media.promify.gr/public/749311103/02.jpeg https://media.promify.gr/public/749311103/03.jpeg https://media.promify.gr/public/749311103/04.jpg https://media.promify.gr/public/749311103/05.jpeg</Additional>
+		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
+		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
+		<VAT>24</VAT>
+		<Price>1.21</Price>
+		<Availability>Άμεσα διαθέσιμο</Availability>
+		<Category_Path>Απωθητικά &amp; Παγίδες &gt; Παγίδες Ζώων</Category_Path>
+		<Manufacturer>Viosarp</Manufacturer>
+		<MPN>VC710</MPN>
+		<Description>VIOSARP ΚΟΛΛΗΤΙΚΗ ΠΑΓΙΔΑ ΠΟΝΤΙΚΩΝ ΚΑΙ ΑΡΟΥΡΑΙΩΝ ΣΕ ΦΥΛΛΟ - 31 x 16 cm  Η κολλητική παγίδα VIOSARP VC710 αποτελεί μια πρακτική λύση παγίδευσης ποντικών και αρουραίων, με επίπεδη κατασκευή και ειδική κολλητική επιφάνεια που συγκρατεί τα τρωκτικά όταν έρθουν σε επαφή μαζί της.  Η παγίδα έχει διαστάσεις 31 x 16 cm και μπορεί να τοποθετηθεί σε επιλεγμένα σημεία εσωτερικών χώρων όπου έχουν παρατηρηθεί ίχνη ή δραστηριότητα τρωκτικών.  Η μορφή φύλλου διευκολύνει την τοποθέτηση σε περιοχές περιορισμένου ύψους, όπως δίπλα σε τοίχους, πίσω από σταθερό εξοπλισμό ή σε άλλα κατάλληλα σημεία διέλευσης.  ΒΑΣΙΚΑ ΧΑΡΑΚΤΗΡΙΣΤΙΚΑ  • Κολλητική επιφάνεια παγίδευσης: Η ειδική κόλλα συγκρατεί τα τρωκτικά που έρχονται σε επαφή με την παγίδα.  • Κατάλληλη για ποντίκια και αρουραίους: Σχεδιασμένη για την παγίδευση τρωκτικών σε επιλεγμένα σημεία διέλευσης.  • Επίπεδη μορφή φύλλου: Επιτρέπει την τοποθέτηση σε σημεία με περιορισμένο διαθέσιμο ύψος.  • Διαστάσεις 31 x 16 cm: Πρακτικό μέγεθος για τοποθέτηση κατά μήκος τοίχων και σε επιλεγμένες περιοχές εσωτερικών χώρων.  • Έτοιμη για χρήση: Δεν απαιτεί ηλεκτρική τροφοδοσία ή μηχανισμό ενεργοποίησης.  • Εύκολη τοποθέτηση: Μπορεί να τοποθετηθεί πάνω σε σταθερή, επίπεδη επιφάνεια.  • Χρήση χωρίς μηχανικό μηχανισμό: Η παγίδευση πραγματοποιείται με την επαφή του τρωκτικού με την κολλητική επιφάνεια.  ΠΕΔΙΑ ΧΡΗΣΗΣ  Η παγίδα μπορεί να χρησιμοποιηθεί σε κατάλληλα, ελεγχόμενα σημεία εσωτερικών χώρων όπου παρατηρείται δραστηριότητα τρωκτικών, όπως:  • Αποθήκες και βοηθητικοί χώροι. • Γκαράζ και υπόγεια. • Χώροι φύλαξης αντικειμένων. • Περιοχές κοντά σε τοίχους και σημεία πιθανής διέλευσης τρωκτικών. • Άλλα κατάλληλα σημεία όπου η παγίδα μπορεί να παραμένει υπό συχνή επιτήρηση.  ΤΕΧΝΙΚΑ ΧΑΡΑΚΤΗΡΙΣΤΙΚΑ  • Εμπορική ονομασία: VIOSARP • Κωδικός προϊόντος: VC710 • Τύπος προϊόντος: Κολλητική παγίδα τρωκτικών • Μορφή: Επίπεδο φύλλο με κολλητική επιφάνεια • Στόχος παγίδευσης: Ποντίκια και αρουραίοι • Διαστάσεις: 31 x 16 x 0,5 cm • Βάρος: 82 g • Τρόπος λειτουργίας: Παγίδευση μέσω επαφής με την κολλητική επιφάνεια • Ηλεκτρική τροφοδοσία: Δεν απαιτείται • Προτεινόμενο περιβάλλον τοποθέτησης: Ελεγχόμενοι εσωτερικοί χώροι • Περιεχόμενο: 1 κολλητική παγίδα σε φύλλο  ΟΔΗΓΙΕΣ ΤΟΠΟΘΕΤΗΣΗΣ ΚΑΙ ΧΡΗΣΗΣ  • Επιλέξτε κατάλληλο σημείο όπου έχουν παρατηρηθεί ίχνη ή δραστηριότητα τρωκτικών. • Τοποθετήστε την παγίδα σε σταθερή, επίπεδη επιφάνεια, ακολουθώντας τις οδηγίες της συσκευασίας. • Προτιμήστε σημεία που μπορούν να ελέγχονται τακτικά και παραμένουν απρόσιτα σε παιδιά, κατοικίδια και άλλα ζώα. • Αποφύγετε την τοποθέτηση σε χώρους όπου η κολλητική επιφάνεια μπορεί να έρθει σε επαφή με τρόφιμα, σκεύη ή αντικείμενα καθημερινής χρήσης. • Ελέγχετε την παγίδα συχνά και διαχειρίζεστε άμεσα οποιοδήποτε ζώο έχει παγιδευτεί, με τον κατάλληλο και ανθρωπιστικό τρόπο. • Για την απομάκρυνση ή αντικατάστασή της, ακολουθείτε τις οδηγίες του προϊόντος και τις ισχύουσες τοπικές απαιτήσεις.  ΣΗΜΑΝΤΙΚΕΣ ΠΛΗΡΟΦΟΡΙΕΣ ΚΑΙ ΠΡΟΦΥΛΑΞΕΙΣ  Οι κολλητικές παγίδες μπορούν να προκαλέσουν τραυματισμό και παρατεταμένη ταλαιπωρία στα ζώα που παγιδεύονται. Για την αντιμετώπιση τρωκτικών, προτιμώνται όπου είναι εφικτό μέθοδοι πρόληψης και ελεγχόμενης παγίδευσης που περιορίζουν την ταλαιπωρία των ζώων.  Μην αφήνετε την παγίδα σε χώρο χωρίς τακτική επιτήρηση. Κρατήστε την μακριά από παιδιά, κατοικίδια και μη στοχευόμενα ζώα.  Αποφύγετε την άμεση επαφή με την κόλλα. Σε περίπτωση ανεπιθύμητης επαφής ή παγίδευσης άλλου ζώου, μην επιχειρείτε βίαιη αποκόλληση και ζητήστε κατάλληλη βοήθεια.  Η χρήση πρέπει να γίνεται σύμφωνα με τις οδηγίες της συσκευασίας και τους ισχύοντες τοπικούς περιορισμούς.</Description>
+		<Quantity>0</Quantity>
 	</product>
 	<product>
 		<ID>74941</ID>
@@ -13114,7 +13132,7 @@
 		<Manufacturer>SIDIRELA</Manufacturer>
 		<MPN>Ε-3475</MPN>
 		<Description>Φίλτρο για απορροφητήρα μεγάλης αντοχής,δεν αναφλέγεται και ταιριάζει σε όλους τους απορροφητήρες Ανθεκτικό στη θερμότητα Διαστάσεις: 45Χ60 cm</Description>
-		<Quantity>373</Quantity>
+		<Quantity>371</Quantity>
 	</product>
 	<product>
 		<ID>76220101</ID>
@@ -15317,7 +15335,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>71.4798</Price>
+		<Price>73.75</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Γραφείου&gt; Γραφεία</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15335,7 +15353,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>42.54</Price>
+		<Price>41.71</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Γραφείου&gt; Γραφεία</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15353,7 +15371,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>95.1</Price>
+		<Price>97.32</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Γραφείου&gt; Γραφεία</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15372,7 +15390,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>140.40675</Price>
+		<Price>141.83</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Γραφείου&gt; Γραφεία</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -15391,7 +15409,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>158.99</Price>
+		<Price>156.01</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Γραφείου&gt; Γραφεία</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -15409,7 +15427,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>135.02</Price>
+		<Price>153.17</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Γραφείου&gt; Γραφεία</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -15427,7 +15445,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>95.70823750000001</Price>
+		<Price>93.6</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Γραφείου&gt; Καρέκλες Γραφείου</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15445,7 +15463,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>150.62</Price>
+		<Price>156.01</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Γραφείου&gt; Καρέκλες Γραφείου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -15463,7 +15481,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>141.83</Price>
+		<Price>127.64</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Γραφείου&gt; Συρταριέρες &amp; Ντουλάπια Γραφείου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -15481,7 +15499,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>141.83</Price>
+		<Price>127.64</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Γραφείου&gt; Συρταριέρες &amp; Ντουλάπια Γραφείου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -15499,7 +15517,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>22.9</Price>
+		<Price>22.69</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Έπιπλα Γραφείου &gt; Βιβλιοθήκες &amp; Ράφια</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -15535,7 +15553,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>22.25</Price>
+		<Price>20.86</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Έπιπλα Γραφείου &gt; Βιβλιοθήκες &amp; Ράφια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15553,7 +15571,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>18.86</Price>
+		<Price>18.44</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Έπιπλα Γραφείου &gt; Βιβλιοθήκες &amp; Ράφια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15571,7 +15589,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>18.86</Price>
+		<Price>18.44</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Έπιπλα Γραφείου &gt; Βιβλιοθήκες &amp; Ράφια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15589,7 +15607,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>22.25</Price>
+		<Price>19.46</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Έπιπλα Γραφείου &gt; Βιβλιοθήκες &amp; Ράφια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15607,7 +15625,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>19.57</Price>
+		<Price>17.02</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Έπιπλα Γραφείου &gt; Βιβλιοθήκες &amp; Ράφια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15625,7 +15643,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>86.23</Price>
+		<Price>80.84</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Έπιπλα Γραφείου &gt; Βιβλιοθήκες &amp; Ράφια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15644,7 +15662,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>86.23</Price>
+		<Price>78</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Έπιπλα Γραφείου &gt; Βιβλιοθήκες &amp; Ράφια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15663,7 +15681,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>77.15</Price>
+		<Price>76.59</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Γραφείου&gt; Βιβλιοθήκες &amp; Ράφια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15681,7 +15699,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>53.89</Price>
+		<Price>45.38</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Γραφείου&gt; Βιβλιοθήκες &amp; Ράφια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15699,7 +15717,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>44.99</Price>
+		<Price>44.49</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Έπιπλα Γραφείου &gt; Βιβλιοθήκες &amp; Ράφια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15717,7 +15735,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>44.99</Price>
+		<Price>38.93</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Έπιπλα Γραφείου &gt; Βιβλιοθήκες &amp; Ράφια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15735,7 +15753,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>47.54997000000001</Price>
+		<Price>44.49</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Έπιπλα Γραφείου &gt; Βιβλιοθήκες &amp; Ράφια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15753,7 +15771,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>28.36</Price>
+		<Price>27.81</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Έπιπλα Γραφείου &gt; Βιβλιοθήκες &amp; Ράφια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15771,7 +15789,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>45.88</Price>
+		<Price>38.93</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Έπιπλα Γραφείου &gt; Βιβλιοθήκες &amp; Ράφια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15789,7 +15807,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>85.09</Price>
+		<Price>88.98</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Έπιπλα Εισόδου</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15807,7 +15825,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>60.06312000000001</Price>
+		<Price>61.18</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Έπιπλα Εισόδου</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15825,7 +15843,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>139.04</Price>
+		<Price>159.89</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Έπιπλα Εισόδου</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15843,7 +15861,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>97.74</Price>
+		<Price>94.54</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Έπιπλα Εισόδου</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15861,7 +15879,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>73.97</Price>
+		<Price>72.3</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Έπιπλα Εισόδου</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15879,7 +15897,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>55.47</Price>
+		<Price>50.05</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Έπιπλα Εισόδου</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15915,7 +15933,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>59.09</Price>
+		<Price>58.39</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Έπιπλα Εισόδου</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15933,7 +15951,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>58.72</Price>
+		<Price>59.57</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Παπουτσοθήκες</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15951,7 +15969,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>58.72</Price>
+		<Price>59.57</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Παπουτσοθήκες</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15969,7 +15987,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>45.9513</Price>
+		<Price>48.22</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Παπουτσοθήκες</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -15987,7 +16005,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>45.9513</Price>
+		<Price>45.38</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Παπουτσοθήκες</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -16005,7 +16023,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>40.8456</Price>
+		<Price>39.71</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Παπουτσοθήκες</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -16022,7 +16040,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>13.62</Price>
+		<Price>12.41</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Παπουτσοθήκες</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -16040,7 +16058,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>63.82125</Price>
+		<Price>65.24</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Παπουτσοθήκες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16076,7 +16094,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>19.86</Price>
+		<Price>18.44</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Παπουτσοθήκες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16094,7 +16112,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>19.86</Price>
+		<Price>18.44</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Παπουτσοθήκες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16112,7 +16130,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>17.02</Price>
+		<Price>16.66</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Παπουτσοθήκες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16147,7 +16165,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>31.34</Price>
+		<Price>29.78</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Παπουτσοθήκες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16234,7 +16252,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>36.87</Price>
+		<Price>31.2</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Παπουτσοθήκες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16252,7 +16270,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>36.87</Price>
+		<Price>31.2</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Παπουτσοθήκες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16270,7 +16288,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>28.365</Price>
+		<Price>22.69</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Παπουτσοθήκες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16288,7 +16306,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>24.96</Price>
+		<Price>19.86</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Μικροέπιπλα&gt; Παπουτσοθήκες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16306,7 +16324,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>24.96</Price>
+		<Price>22.69</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Διακοσμητικά Δαπέδου&gt; Καλόγεροι</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16324,7 +16342,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>31.2</Price>
+		<Price>28.37</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Διακοσμητικά Δαπέδου&gt; Καλόγεροι</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -16342,7 +16360,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>31.2</Price>
+		<Price>28.37</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Διακοσμητικά Δαπέδου&gt; Καλόγεροι</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -16360,7 +16378,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>31.2</Price>
+		<Price>28.37</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Διακοσμητικά Δαπέδου&gt; Καλόγεροι</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -16378,31 +16396,13 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>29.99</Price>
+		<Price>26.95</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Διακοσμητικά Δαπέδου&gt; Καλόγεροι</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
 		<MPN>RCR16BX</MPN>
 		<Description>Θα το λατρέψετε! Δεν έχετε πού να τακτοποιήσετε τα ακατάστατα ρούχα σας πεταμένα στον καναπέ; Αυτό το δέντρο για την είσοδο θα σας βοηθήσει να ξεφύγετε από αυτό το χάος! Με μια απλή τριγωνική σιλουέτα, αυτή η ραφιέρα διαθέτει 6 κομψούς γάντζους και δύο στιβαρά ράφια - κρατήστε τα πράγματά σας μακριά.  Σταθερότητα Πρώτα: Κατασκευασμένο από ατσάλινο σκελετό και χοντρή μοριοσανίδα, το δέντρο παλτών διαθέτει ανώτερη ανθεκτικότητα και σταθερότητα. Τριγωνική βάση για πρόσθετη σταθερότητα. Κάθε γάντζο αντέχει έως και 11 λίβρες, κάθε ράφι 22 λίβρες.  Σχεδιασμός για επιπλέον αποθηκευτικό χώρο: Δύο τριγωνικά ράφια με μια εντυπωσιακή ρουστίκ καφέ επιφάνεια στολίζουν την τούρτα της ραφιέρας, προσφέροντας παράλληλα επιπλέον αποθηκευτικό χώρο. Μπορείτε να προσθέσετε ένα φυτό σε γλάστρα για να ζωντανέψετε τα πάντα.  Μινιμαλιστικό Στυλ: Αυτή η μινιμαλιστική κρεμάστρα δημιουργεί έναν γαλήνιο και οργανωμένο χώρο με χώρο για να αναπνέετε στο σπίτι σας. Ανοίξτε την πόρτα και βγάλτε το βαρύ παλτό, χαλαρώστε και ξεκουραστείτε στο τέλος της ημέρας.  Τι αποκτάτε: Μια βάση κρεμάστρας σε βιομηχανικό στιλ με 6 λείους γάντζους και δύο τριγωνικά ράφια αποθήκευσης, μια τσάντα με αξεσουάρ και εύκολες οδηγίες - δώστε στο σπίτι σας μια οργανωμένη και κομψή εμφάνιση.  Προδιαγραφές:  Χρώμα: Ρουστίκ Καφέ Υλικό: Μοριοσανίδα, Χάλυβας Μέγεθος: 19,5"Β x 19,5"Π x 70,5"Υ (49,5 x 49,5 x 179 εκ.) Βάρος: 7,3 λίβρες (3,3 κιλά) Χωρητικότητα φορτίου κάθε γάντζου: 5 κιλά (11 λίβρες) Χωρητικότητα κάθε ραφιού: 10 κιλά (22 λίβρες) Περιεχόμενα συσκευασίας:  1 x Ράφι ρούχων 1 x οδηγίες</Description>
 		<Quantity>58</Quantity>
-	</product>
-	<product>
-		<ID>7700123104</ID>
-		<Barcode>5206753046806</Barcode>
-		<Name>Καλόγερος Ξύλινος 8 θέσεων σε Φυσικό Χρώμα 42x42x175cm WR4435</Name>
-		<Product_Link>https://www.skroutz.gr/s/57570742/Viosarp-Kalogeros-Xylinos-Mpez-5206753046806-42x42x175cm.html</Product_Link>
-		<Image_Link>https://a.scdn.gr/images/sku_images/104741/104741365/fixedratio_20241120142419_84f949d4.jpeg</Image_Link>
-		<Additional>https://viosarp.gr/sites/default/files/styles/product_detailed_page_800_800px/public/products/5206753046806.jpg?itok=04kbS7ff</Additional>
-		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
-		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
-		<VAT>24</VAT>
-		<Price>18.46</Price>
-		<Availability>Άμεσα διαθέσιμο</Availability>
-		<Category_Path>Σπίτι - Κήπος&gt; Διακοσμητικά Δαπέδου&gt; Καλόγεροι</Category_Path>
-		<Manufacturer>Viosarp</Manufacturer>
-		<MPN>WR4435</MPN>
-		<Description>Ο καλόγερος της Viosarp φέρνει φυσική ζεστασιά και στυλ στον χώρο σας. Κατασκευασμένος από ξύλινο υλικό, συνδυάζει ανθεκτικότητα με φυσική ομορφιά. Με ύψος 175 εκατοστά, προσφέρει άφθονο χώρο για να κρεμάσετε ρούχα και αξεσουάρ, διατηρώντας τον χώρο σας οργανωμένο και τακτοποιημένο.  Οι χρήστες που τον έχουν αγοράσει τον ξεχωρίζουν κυρίως γιατί είναι σταθερή/στιβαρή κατασκευή.</Description>
-		<Quantity>0</Quantity>
 	</product>
 	<product>
 		<ID>7700123105</ID>
@@ -16414,7 +16414,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>53.89</Price>
+		<Price>51.06</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αποθήκευση Ρούχων &gt; Κρεμάστρες Δαπέδου</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -16468,7 +16468,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>29.24757</Price>
+		<Price>28.07</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Διακόσμηση Τοίχου &gt; Κρεμάστρες Τοίχου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16486,7 +16486,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>15.510075</Price>
+		<Price>15.51</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Διακόσμηση Τοίχου &gt; Κρεμάστρες Τοίχου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16522,7 +16522,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>17.02</Price>
+		<Price>13.62</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Διακόσμηση Τοίχου&gt;Κρεμάστρες Τοίχου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16557,7 +16557,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>16.43</Price>
+		<Price>13.15</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αποθήκευση Ρούχων &gt; Κρεμάστρες Ντουλάπας</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16575,7 +16575,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>22.87</Price>
+		<Price>21.44</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αποθήκευση Ρούχων &gt; Κρεμάστρες Ντουλάπας</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16593,7 +16593,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>26.3</Price>
+		<Price>24.65</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αποθήκευση Ρούχων &gt; Κρεμάστρες Ντουλάπας</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16611,7 +16611,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>14.43</Price>
+		<Price>16.43</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αποθήκευση Ρούχων &gt; Κρεμάστρες Ντουλάπας</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16629,7 +16629,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>9.86</Price>
+		<Price>8.22</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αποθήκευση Ρούχων &gt; Κρεμάστρες Ντουλάπας</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16647,7 +16647,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>18.08</Price>
+		<Price>16.43</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αποθήκευση Ρούχων &gt; Κρεμάστρες Ντουλάπας</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16665,7 +16665,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>26.3</Price>
+		<Price>21.37</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αποθήκευση Ρούχων &gt; Κρεμάστρες Ντουλάπας</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16683,7 +16683,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>26.3</Price>
+		<Price>19.72</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αποθήκευση Ρούχων &gt; Κρεμάστρες Ντουλάπας</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16701,7 +16701,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>26.3</Price>
+		<Price>19.72</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αποθήκευση Ρούχων &gt; Κρεμάστρες Ντουλάπας</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16755,7 +16755,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>53.04</Price>
+		<Price>42.55</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αποθήκευση Ρούχων &gt; Κρεμάστρες Δαπέδου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16773,7 +16773,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>45.38</Price>
+		<Price>42.55</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αποθήκευση Ρούχων &gt; Κρεμάστρες Δαπέδου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16791,7 +16791,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>28.08</Price>
+		<Price>32.62</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αποθήκευση Ρούχων &gt; Κρεμάστρες Δαπέδου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16809,7 +16809,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>55.85</Price>
+		<Price>59.57</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αποθήκευση Ρούχων &gt; Κρεμάστρες Δαπέδου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16827,7 +16827,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>70.91</Price>
+		<Price>68.08</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αποθήκευση Ρούχων &gt; Κρεμάστρες Δαπέδου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -16897,7 +16897,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>48.75</Price>
+		<Price>41.36</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Έπιπλα Κρεβατοκάμαρας &gt; Κομοδίνα</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -16915,7 +16915,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>23.63</Price>
+		<Price>23.78</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Έπιπλα Κρεβατοκάμαρας &gt; Κομοδίνα</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -16933,7 +16933,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>171.71</Price>
+		<Price>139.04</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Έπιπλα Κρεβατοκάμαρας&gt; Συρταριέρες Κρεβατοκάμαρας</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -16951,7 +16951,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>98.23</Price>
+		<Price>88.63</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Έπιπλα Κρεβατοκάμαρας&gt; Συρταριέρες Κρεβατοκάμαρας</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -16969,7 +16969,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>127.63</Price>
+		<Price>133.47</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Έπιπλα Κρεβατοκάμαρας&gt; Τουαλέτες Κρεβατοκάμαρας</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -16987,7 +16987,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>145.15</Price>
+		<Price>180.75</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Έπιπλα Κρεβατοκάμαρας&gt; Τουαλέτες Κρεβατοκάμαρας</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17005,7 +17005,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>157.67</Price>
+		<Price>161.28</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Έπιπλα Κρεβατοκάμαρας&gt; Τουαλέτες Κρεβατοκάμαρας</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17023,7 +17023,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>153.63</Price>
+		<Price>164.06</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Έπιπλα Κρεβατοκάμαρας&gt; Τουαλέτες Κρεβατοκάμαρας</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17041,7 +17041,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>95.1</Price>
+		<Price>97.32</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Έπιπλα Κρεβατοκάμαρας&gt; Τουαλέτες Κρεβατοκάμαρας</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17059,7 +17059,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>140.15</Price>
+		<Price>139.04</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Έπιπλα Κρεβατοκάμαρας&gt; Τουαλέτες Κρεβατοκάμαρας</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17077,7 +17077,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>141.683175</Price>
+		<Price>141.83</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Διακοσμητικά Δαπέδου &gt; Καθρέπτες Δαπέδου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17095,7 +17095,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>173.03</Price>
+		<Price>144.66</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Διακοσμητικά Δαπέδου &gt; Καθρέπτες Δαπέδου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17113,7 +17113,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>22.45</Price>
+		<Price>23.63</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Μόδας&gt; Κοσμήματα&gt; Μπιζουτιέρες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17131,7 +17131,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>14.77</Price>
+		<Price>15.29</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Μόδα &gt; Ρολόγια &gt; Θήκες &amp; Κουρδιστήρια Ρολογιών</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17149,7 +17149,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>11.76</Price>
+		<Price>11.89</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Μόδα &gt; Ρολόγια &gt; Θήκες &amp; Κουρδιστήρια Ρολογιών</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17167,7 +17167,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>39.88</Price>
+		<Price>44.31</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Κοσμήματα &gt;Μπιζουτιέρες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17185,7 +17185,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>39.88</Price>
+		<Price>44.31</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Κοσμήματα &gt;Μπιζουτιέρες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17203,7 +17203,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>67.95</Price>
+		<Price>62.04</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Κοσμήματα &gt;Μπιζουτιέρες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17221,7 +17221,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>50.52</Price>
+		<Price>53.18</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Κοσμήματα &gt;Μπιζουτιέρες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17239,7 +17239,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>95.72</Price>
+		<Price>91.58</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Κοσμήματα &gt;Μπιζουτιέρες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17257,7 +17257,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>39</Price>
+		<Price>33.97</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Διακόσμηση Καθρέπτες Καθρέπτες Τοίχου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17275,7 +17275,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>44.02</Price>
+		<Price>42.73</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Διακόσμηση&gt; Αποθήκευση Ρούχων&gt; Υφασμάτινες Ντουλάπες</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17293,7 +17293,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>88.6</Price>
+		<Price>82.89</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Διακόσμηση&gt; Έπιπλα Κρεβατοκάμαρας&gt; Κρεβάτια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17312,7 +17312,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>88.6</Price>
+		<Price>82.89</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Διακόσμηση&gt; Έπιπλα Κρεβατοκάμαρας&gt; Κρεβάτια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17331,7 +17331,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>120.04</Price>
+		<Price>114.33</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Διακόσμηση&gt; Έπιπλα Κρεβατοκάμαρας&gt; Κρεβάτια</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17349,7 +17349,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>199.12</Price>
+		<Price>184.37</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Διακόσμηση&gt; Έπιπλα Κρεβατοκάμαρας&gt; Στρώματα Ύπνου</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17367,7 +17367,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>226.92</Price>
+		<Price>201.39</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Διακόσμηση&gt; Έπιπλα Κρεβατοκάμαρας&gt; Στρώματα Ύπνου</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17385,7 +17385,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>61.74</Price>
+		<Price>54.31</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Είδη Καθαρισμού &amp; Οικιακής Χρήσης &gt; Κάδοι Απορριμμάτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17403,7 +17403,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>14.41</Price>
+		<Price>9.6</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Είδη Οικιακής Χρήσης &gt; Κάδοι Απορριμμάτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17421,7 +17421,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>14.41</Price>
+		<Price>9.6</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Είδη Οικιακής Χρήσης &gt; Κάδοι Απορριμμάτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17439,7 +17439,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>34.3</Price>
+		<Price>26.41</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Είδη Οικιακής Χρήσης &gt; Κάδοι Απορριμμάτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17457,7 +17457,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>53.59</Price>
+		<Price>45.62</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Είδη Οικιακής Χρήσης &gt; Κάδοι Απορριμμάτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17475,7 +17475,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>16.81</Price>
+		<Price>13.2</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Είδη Οικιακής Χρήσης &gt; Κάδοι Απορριμμάτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17493,7 +17493,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>17.1492</Price>
+		<Price>13.2</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Είδη Οικιακής Χρήσης &gt; Κάδοι Απορριμμάτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17511,7 +17511,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>16.81</Price>
+		<Price>14.41</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Είδη Οικιακής Χρήσης &gt; Κάδοι Απορριμμάτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17529,7 +17529,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>144.05</Price>
+		<Price>131.48</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Είδη Καθαρισμού &amp; Οικιακής Χρήσης &gt; Κάδοι Απορριμμάτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17547,7 +17547,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>144.05</Price>
+		<Price>131.48</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Είδη Καθαρισμού &amp; Οικιακής Χρήσης &gt; Κάδοι Απορριμμάτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17636,7 +17636,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>53.60985000000001</Price>
+		<Price>53.89</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Μπάνιου&gt; Ντουλάπια Μπάνιου</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17654,7 +17654,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>48.22</Price>
+		<Price>56.73</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Μπάνιου&gt; Ντουλάπια Μπάνιου</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17672,7 +17672,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>42.55</Price>
+		<Price>35.46</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Μπάνιου&gt; Ντουλάπια Μπάνιου</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17725,7 +17725,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>61.26840000000001</Price>
+		<Price>76.59</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Μπάνιου&gt; Στήλες Μπάνιου</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17744,7 +17744,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>45.81</Price>
+		<Price>45.38</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Μπάνιου&gt; Ραφιέρες Μπάνιου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17762,7 +17762,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>17.87</Price>
+		<Price>17.02</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Μπάνιου&gt; Ραφιέρες Μπάνιου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17780,7 +17780,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>19.86</Price>
+		<Price>17.02</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Μπάνιου&gt; Ραφιέρες Μπάνιου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17798,7 +17798,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>38.59</Price>
+		<Price>37.16</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Αξεσουάρ Μπάνιου&gt; Καλάθια Απλύτων</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17816,7 +17816,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>38.59</Price>
+		<Price>37.16</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Αξεσουάρ Μπάνιου&gt; Καλάθια Απλύτων</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17851,7 +17851,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>23.15</Price>
+		<Price>24.58</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Αξεσουάρ Μπάνιου&gt; Καλάθια Απλύτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17906,7 +17906,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>48.22</Price>
+		<Price>45.38</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Αξεσουάρ Μπάνιου&gt; Καλάθια Απλύτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17924,7 +17924,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>48.22</Price>
+		<Price>45.38</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Αξεσουάρ Μπάνιου&gt; Καλάθια Απλύτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17942,7 +17942,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>18.44</Price>
+		<Price>19.57</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Αξεσουάρ Μπάνιου&gt; Καλάθια Απλύτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17960,7 +17960,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>18.44</Price>
+		<Price>19.57</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Αξεσουάρ Μπάνιου&gt; Καλάθια Απλύτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -17978,7 +17978,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>47.52</Price>
+		<Price>44.3</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Αξεσουάρ Μπάνιου&gt; Καλάθια Απλύτων</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -17996,7 +17996,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>42.44427</Price>
+		<Price>42.87</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Αξεσουάρ Μπάνιου&gt; Καλάθια Απλύτων</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -18014,7 +18014,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>43.73046</Price>
+		<Price>42.87</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Αξεσουάρ Μπάνιου&gt; Καλάθια Απλύτων</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -18068,7 +18068,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>37.16</Price>
+		<Price>34.3</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Αξεσουάρ Μπάνιου&gt; Καλάθια Απλύτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -18086,7 +18086,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>44.59</Price>
+		<Price>41.44</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Αξεσουάρ Μπάνιου&gt; Καλάθια Απλύτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -18104,7 +18104,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>61.73712</Price>
+		<Price>60.02</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Αξεσουάρ Μπάνιου&gt; Καλάθια Απλύτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -18123,7 +18123,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>67.88</Price>
+		<Price>65.74</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Αξεσουάρ Μπάνιου&gt; Καλάθια Απλύτων</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -18377,7 +18377,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>21.39</Price>
+		<Price>21.96</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Αξεσουάρ Μπάνιου&gt; Καπάκια Λεκάνης</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -18395,7 +18395,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>24.96</Price>
+		<Price>23.96</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Αξεσουάρ Μπάνιου&gt; Καπάκια Λεκάνης</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -18661,7 +18661,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>269</Price>
+		<Price>276.56</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Έπιπλα Κήπου &amp; Βεράντας&gt; Ομπρέλες Κήπου &amp; Βεράντας</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -18789,7 +18789,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>58.39</Price>
+		<Price>48.66</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κήπος - Εργαλεία&gt; Ραφιέρες &amp; Εξαρτήματα Dexion&gt; Ραφιέρες Dexion</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -18807,7 +18807,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>43.8</Price>
+		<Price>37.54</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κήπος - Εργαλεία&gt; Ραφιέρες &amp; Εξαρτήματα Dexion&gt; Ραφιέρες Dexion</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -18825,7 +18825,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>72.99</Price>
+		<Price>63.96</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κήπος - Εργαλεία&gt; Ραφιέρες &amp; Εξαρτήματα Dexion&gt; Ραφιέρες Dexion</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -18843,7 +18843,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>42.87</Price>
+		<Price>38.59</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Προϊόντα Οικιακής Χρήσης &gt; Γραμματοκιβώτια</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -18861,7 +18861,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>20.65</Price>
+		<Price>22.87</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Προϊόντα Οικιακής Χρήσης &gt; Γραμματοκιβώτια</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -19018,7 +19018,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>39.99</Price>
+		<Price>33.48</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Λευκά Είδη&gt; Μαξιλάρια Ύπνου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -19436,7 +19436,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>19.65</Price>
+		<Price>22.08</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Διακόσμηση&gt; Κορνίζες &amp; Άλμπουμ</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -19454,7 +19454,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>51.057</Price>
+		<Price>49.64</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Διακόσμηση&gt; Διακοσμητικά Καλάθια &amp; Κουτιά&gt; Διακοσμητικά Μπαούλα</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -19472,7 +19472,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>79.14</Price>
+		<Price>76.59</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Διακόσμηση&gt; Διακοσμητικά Καλάθια &amp; Κουτιά&gt; Διακοσμητικά Μπαούλα</Category_Path>
 		<Manufacturer>Vasagle</Manufacturer>
@@ -19508,7 +19508,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>56.73</Price>
+		<Price>48.22</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Αξεσουάρ Ποτών &gt; Κάβες Ποτών</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -19596,7 +19596,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>45.38</Price>
+		<Price>38.29</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt; Σκάλες&gt; Σκαλοσκαμπό</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -19845,7 +19845,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>43.92</Price>
+		<Price>34.22</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κήπος - Εργαλεία&gt; Κηπουρική&gt; Καρότσια Κήπου</Category_Path>
 		<Manufacturer>Songmics</Manufacturer>
@@ -19915,7 +19915,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>45.06</Price>
+		<Price>41.23</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κατοικίδια&gt; Γάτες&gt; Ονυχοδρόμια</Category_Path>
 		<Manufacturer>Feandrea</Manufacturer>
@@ -19933,7 +19933,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>113.97</Price>
+		<Price>117.8</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κατοικίδια&gt; Γάτες&gt; Ονυχοδρόμια</Category_Path>
 		<Manufacturer>Feandrea</Manufacturer>
@@ -19952,7 +19952,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>124.57</Price>
+		<Price>126.64</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κατοικίδια&gt; Γάτες&gt; Ονυχοδρόμια</Category_Path>
 		<Manufacturer>Feandrea</Manufacturer>
@@ -19971,7 +19971,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>67.735</Price>
+		<Price>64.79</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κατοικίδια&gt; Γάτες&gt; Ονυχοδρόμια</Category_Path>
 		<Manufacturer>Feandrea</Manufacturer>
@@ -19990,7 +19990,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>67.735</Price>
+		<Price>64.79</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κατοικίδια&gt; Γάτες&gt; Ονυχοδρόμια</Category_Path>
 		<Manufacturer>Feandrea</Manufacturer>
@@ -20009,7 +20009,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>58.75</Price>
+		<Price>51.83</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κατοικίδια&gt; Γάτες&gt; Ονυχοδρόμια</Category_Path>
 		<Manufacturer>Feandrea</Manufacturer>
@@ -20028,7 +20028,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>58.75</Price>
+		<Price>51.83</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κατοικίδια&gt; Γάτες&gt; Ονυχοδρόμια</Category_Path>
 		<Manufacturer>Feandrea</Manufacturer>
@@ -20047,7 +20047,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>113.38</Price>
+		<Price>97.19</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κατοικίδια&gt; Γάτες&gt; Ονυχοδρόμια</Category_Path>
 		<Manufacturer>Feandrea</Manufacturer>
@@ -20066,7 +20066,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>113.38</Price>
+		<Price>103.66</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κατοικίδια&gt; Γάτες&gt; Ονυχοδρόμια</Category_Path>
 		<Manufacturer>Feandrea</Manufacturer>
@@ -20085,7 +20085,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>30.78</Price>
+		<Price>32.4</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κατοικίδια&gt; Κρεβάτια Σκύλων</Category_Path>
 		<Manufacturer>Feandrea</Manufacturer>
@@ -20103,7 +20103,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>39.17</Price>
+		<Price>38.87</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κατοικίδια&gt; Κρεβάτια Σκύλων</Category_Path>
 		<Manufacturer>Feandrea</Manufacturer>
@@ -20127,7 +20127,7 @@
 		<Manufacturer>OEM</Manufacturer>
 		<MPN>PET-6100301</MPN>
 		<Description>Χαρίστε στο κατοικίδιό σας έναν ζεστό και άνετο χώρο ξεκούρασης με το αυτοθερμαινόμενο χαλάκι κατοικιδίων, σχεδιασμένο να διατηρεί τη φυσική θερμοκρασία του σώματος χωρίς τη χρήση ηλεκτρικού ρεύματος.  Η ειδική εσωτερική ισοθερμική στρώση αλουμινίου αντανακλά τη θερμότητα που παράγει το σώμα του ζώου, συμβάλλοντας στη διατήρηση μιας ευχάριστης θερμοκρασίας ακόμη και τις κρύες ημέρες του χειμώνα.  Με απαλή επιφάνεια, αφαιρούμενο και πλενόμενο κάλυμμα, αποτελεί ιδανική επιλογή για σκύλους και γάτες κάθε ηλικίας.  Αυτοθερμαινόμενη τεχνολογία χωρίς ρεύμα  Το χαλάκι αξιοποιεί τη θερμότητα που εκπέμπει φυσικά το σώμα του κατοικιδίου και τη διατηρεί χάρη στην ειδική ανακλαστική μόνωση.  Δεν απαιτεί: Ηλεκτρική παροχή Μπαταρίες Καλώδια Φόρτιση  Έτσι προσφέρει ασφάλεια και οικονομία, ενώ μπορεί να χρησιμοποιηθεί οποιαδήποτε στιγμή.  Μαλακή και άνετη επιφάνεια  Η επάνω πλευρά διαθέτει ιδιαίτερα απαλή υφή που προσφέρει άνεση κατά την ξεκούραση, ενώ η εσωτερική θερμομονωτική στρώση βοηθά στη διατήρηση της θερμότητας.  Ιδανικό για:  καθημερινό ύπνο, χαλάρωση, ξεκούραση μετά τη βόλτα, ηλικιωμένα κατοικίδια, νεαρά κουτάβια και γατάκια. Αφαιρούμενο και πλενόμενο κάλυμμα  Το εξωτερικό κάλυμμα αφαιρείται εύκολα ώστε να μπορεί να πλένεται, διατηρώντας το χαλάκι καθαρό και υγιεινό για το κατοικίδιό σας.  Αντιολισθητική βάση  Η κάτω πλευρά διαθέτει αντιολισθητική επιφάνεια που βοηθά το χαλάκι να παραμένει σταθερό στο πάτωμα κατά τη χρήση.  Ιδανικό για πολλές χρήσεις  Το αυτοθερμαινόμενο χαλάκι είναι κατάλληλο για:  σπίτι, διαμέρισμα, κρεβατάκι κατοικιδίου, πάτωμα, καναπέ (με προστατευτικό), crate και κλουβί μεταφοράς, ταξίδια, εξοχικό. Πλεονεκτήματα  ✔ Αυτοθερμαινόμενο – χωρίς ηλεκτρικό ρεύμα  ✔ Ειδική θερμομονωτική στρώση αλουμινίου  ✔ Διατηρεί τη φυσική θερμότητα του σώματος  ✔ Μαλακή και άνετη επιφάνεια  ✔ Αφαιρούμενο και πλενόμενο κάλυμμα  ✔ Αντιολισθητική βάση  ✔ Ελαφρύ και εύκολο στη μεταφορά  ✔ Κατάλληλο για σκύλους και γάτες  ✔ Ιδανικό για χρήση όλο τον χειμώνα  Τεχνικά χαρακτηριστικά Τύπος: Αυτοθερμαινόμενο χαλάκι κατοικιδίων Διαστάσεις: 60 × 46 cm Σχήμα: Ορθογώνιο Χρώμα: Μπεζ Θέρμανση: Παθητική (χωρίς ρεύμα) Εσωτερική μόνωση: Ανακλαστικό φύλλο αλουμινίου Κάλυμμα: Αφαιρούμενο Πλύσιμο καλύμματος: Ναι Αντιολισθητική βάση: Ναι Κατάλληλο για: Σκύλους και γάτες Περιεχόμενα συσκευασίας 1 × Αυτοθερμαινόμενο χαλάκι κατοικιδίων 1 × Αφαιρούμενο κάλυμμα</Description>
-		<Quantity>54</Quantity>
+		<Quantity>51</Quantity>
 	</product>
 	<product>
 		<ID>776100301</ID>
@@ -20139,7 +20139,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>46.38</Price>
+		<Price>45.35</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Κατοικίδια Μεταφορά Σκύλων Τσάντες Μεταφοράς Σκύλων</Category_Path>
 		<Manufacturer>Feandrea</Manufacturer>
@@ -20605,7 +20605,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>37.05</Price>
+		<Price>40.75</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Υγεία - Ομορφιά Έπιπλα Νοσηλείας Εξοπλισμός Νοσοκομειακών Κρεβατιών</Category_Path>
 		<Manufacturer>OEM</Manufacturer>
@@ -24583,7 +24583,7 @@
 		<Manufacturer>Eurolamp</Manufacturer>
 		<MPN>147-29156</MPN>
 		<Description>Η θερμάστρα χαλαζία Eurolamp 2800W 3Face είναι μια ισχυρή ηλεκτρική συσκευή θέρμανσης, σχεδιασμένη για αποτελεσματική και γρήγορη παροχή θερμότητας σε εσωτερικούς χώρους. Διαθέτει 7 θερμαντικούς λαμπτήρες χαλαζία, τρεις όψεις εκπομπής θερμότητας, ρυθμιζόμενο θερμοστάτη και πέντε βαθμίδες λειτουργίας, προσφέροντας ευελιξία στην καθημερινή χρήση.  Με ονομαστική ισχύ 2800W και δηλωμένη κάλυψη χώρου έως 30 m², αποτελεί μια πρακτική επιλογή για το σαλόνι, το καθιστικό, το γραφείο και άλλους εσωτερικούς χώρους που χρειάζονται ενισχυμένη θέρμανση.  Θέρμανση 3Face – Εκπομπή θερμότητας από τρεις όψεις  Ένα από τα σημαντικότερα χαρακτηριστικά της θερμάστρας είναι ο σχεδιασμός 3Face, ο οποίος επιτρέπει την εκπομπή θερμότητας από τρεις όψεις της συσκευής.  Σε αντίθεση με τις συμβατικές θερμάστρες χαλαζία που κατευθύνουν τη θερμότητα κυρίως προς τα εμπρός, ο σχεδιασμός αυτός συμβάλλει στην ευρύτερη διάδοσή της στον χώρο.  Έτσι, η θερμάστρα μπορεί να εξυπηρετεί περισσότερα σημεία γύρω από τη συσκευή, ανάλογα με τη θέση τοποθέτησής της.  7 λαμπτήρες χαλαζία και ισχύς 2800W  Η συσκευή διαθέτει επτά θερμαντικούς λαμπτήρες χαλαζία (Quartz Tubes), οι οποίοι προσφέρουν γρήγορη παραγωγή ακτινοβολούμενης θερμότητας.  Η τεχνολογία χαλαζία επιτρέπει την άμεση αίσθηση ζεστασιάς, χωρίς να απαιτείται πολύωρη προθέρμανση.  Η συνολική ονομαστική ισχύς των 2800W προσφέρει υψηλή θερμαντική απόδοση, καθιστώντας τη συσκευή κατάλληλη για περιπτώσεις όπου απαιτείται ισχυρότερη θέρμανση.  Πέντε βαθμίδες λειτουργίας  Η θερμάστρα διαθέτει 5 βαθμίδες λειτουργίας, επιτρέποντας την προσαρμογή της θερμαντικής απόδοσης στις εκάστοτε ανάγκες.  Μπορείτε να επιλέγετε διαφορετική ένταση θέρμανσης ανάλογα με τις συνθήκες του χώρου, αποφεύγοντας τη συνεχή λειτουργία στη μέγιστη ισχύ όταν δεν είναι απαραίτητη.  Ρυθμιζόμενος θερμοστάτης  Ο ενσωματωμένος ρυθμιζόμενος θερμοστάτης επιτρέπει τον έλεγχο της λειτουργίας θέρμανσης σύμφωνα με την επιλεγμένη ρύθμιση.  Σε συνδυασμό με τις πέντε βαθμίδες λειτουργίας, προσφέρει μεγαλύτερη ευελιξία και ευκολότερη προσαρμογή της συσκευής στις ανάγκες του χρήστη.  Κάλυψη χώρου έως 30 m²  Σύμφωνα με τις προδιαγραφές της Eurolamp, η θερμάστρα προσφέρει κάλυψη χώρου έως 30 m².  Η πραγματική απόδοση εξαρτάται από τη θερμομόνωση του κτιρίου, τις εξωτερικές συνθήκες, το ύψος του χώρου και τη θέση εγκατάστασης.  Η θερμότητα από τους λαμπτήρες χαλαζία γίνεται ιδιαίτερα αισθητή στα σημεία προς τα οποία εκπέμπεται η ακτινοβολία.  Ασφάλεια και σταθερή κατασκευή  Η θερμάστρα διαθέτει διακόπτη ασφαλείας, σύμφωνα με τις προδιαγραφές του κατασκευαστή.  Το μπροστινό προστατευτικό μεταλλικό πλέγμα περιορίζει την πιθανότητα άμεσης επαφής με τους θερμαντικούς λαμπτήρες, ενώ η επιδαπέδια κατασκευή διαθέτει τέσσερα στηρίγματα για σταθερή τοποθέτηση.  Ο μαύρος σχεδιασμός της ταιριάζει σε διαφορετικούς χώρους κατοικίας ή επαγγελματικής χρήσης.  Τεχνικά χαρακτηριστικά  Κατασκευαστής: Eurolamp  Τύπος: Ηλεκτρική θερμάστρα χαλαζία  Σχεδιασμός: 3Face – Εκπομπή θερμότητας από 3 όψεις  Ονομαστική ισχύς: 2800W  Θερμαντικά στοιχεία: 7 λαμπτήρες χαλαζία (Quartz Tubes)  Βαθμίδες λειτουργίας: 5  Θερμοστάτης: Ρυθμιζόμενος  Κάλυψη χώρου: Έως 30 m²  Διακόπτης ασφαλείας: Ναι  Βαθμός προστασίας: IP20  Τάση τροφοδοσίας: 220–240V  Συχνότητα λειτουργίας: 50/60Hz  Ονομαστική ένταση ρεύματος: 11A (σύμφωνα με τον κατασκευαστή)  Διαστάσεις (Μ × Π × Υ): 44 × 17,7 × 44,5 cm  Καθαρό βάρος: 2,5 kg  Μικτό βάρος: 4 kg  Χρώμα: Μαύρο  Ένδειξη CE: Ναι  Εγγύηση Eurolamp: 2 χρόνια  Χώρα κατασκευής: Κίνα  Οδηγίες ασφαλούς χρήσης  Τοποθετείτε τη θερμάστρα σε επίπεδη, σταθερή και ανθεκτική στη θερμότητα επιφάνεια.  Διατηρείτε επαρκείς αποστάσεις από κουρτίνες, έπιπλα και εύφλεκτα αντικείμενα, σύμφωνα με τις οδηγίες του κατασκευαστή.  Μην καλύπτετε τη συσκευή και μη χρησιμοποιείτε τη θερμάστρα για στέγνωμα ρούχων.  Μην αγγίζετε το προστατευτικό πλέγμα ή τα θερμά μέρη όσο λειτουργεί ή πριν κρυώσει.  Λόγω βαθμού προστασίας IP20, η συσκευή δεν είναι κατάλληλη για έκθεση σε νερό, πιτσιλιές ή χρήση σε εξωτερικό χώρο.  Συνδέετε τη συσκευή σε κατάλληλη ηλεκτρική πρίζα, αποφεύγοντας πολύπριζα και προεκτάσεις που δεν είναι πιστοποιημένα για το απαιτούμενο ηλεκτρικό φορτίο.  Αποσυνδέετε τη συσκευή από την παροχή ρεύματος όταν δεν χρησιμοποιείται.  Η Eurolamp 3Face 2800W συνδυάζει ισχυρή θέρμανση, ευρύτερη εκπομπή θερμότητας, πέντε βαθμίδες λειτουργίας και ρυθμιζόμενο θερμοστάτη, αποτελώντας μια λειτουργική επιλογή για όσους αναζητούν αποτελεσματική συμπληρωματική θέρμανση εσωτερικών χώρων.</Description>
-		<Quantity>30</Quantity>
+		<Quantity>29</Quantity>
 	</product>
 	<product>
 		<ID>799200111</ID>
@@ -24689,7 +24689,7 @@
 		<Manufacturer>Eurolamp</Manufacturer>
 		<MPN>300-41353</MPN>
 		<Description>Το κεραμικό αερόθερμο Eurolamp 1500W αποτελεί μια σύγχρονη και πρακτική λύση για τη συμπληρωματική θέρμανση εσωτερικών χώρων. Συνδυάζει αποδοτικό κεραμικό θερμαντικό στοιχείο, λειτουργία περιστροφής, ηλεκτρονικό θερμοστάτη και ψηφιακή οθόνη LED, προσφέροντας ευκολία στον χειρισμό και άνεση στην καθημερινή χρήση.  Με κομψό κυλινδρικό σχεδιασμό, μαύρο χρώμα και συμπαγείς διαστάσεις, μπορεί να τοποθετηθεί εύκολα σε υπνοδωμάτια, γραφεία, καθιστικά και άλλους εσωτερικούς χώρους όπου απαιτείται πρόσθετη θέρμανση.  Κεραμικό θερμαντικό στοιχείο 1500W  Η συσκευή διαθέτει κεραμικό θερμαντικό στοιχείο, το οποίο σε συνδυασμό με τον ενσωματωμένο ανεμιστήρα συμβάλλει στη γρήγορη μεταφορά θερμού αέρα στον χώρο.  Με μέγιστη ισχύ 1500W, είναι κατάλληλη για συμπληρωματική θέρμανση χώρων έως 25 m², σύμφωνα με τα στοιχεία του κατασκευαστή. Η πραγματική απόδοση εξαρτάται από τη θερμομόνωση, την εξωτερική θερμοκρασία και τις συνθήκες του χώρου.  Περιστρεφόμενη λειτουργία για καλύτερη κατανομή θερμότητας  Ένα από τα σημαντικότερα πλεονεκτήματα του αερόθερμου είναι η λειτουργία περιστροφής.  Αντί ο θερμός αέρας να κατευθύνεται συνεχώς προς ένα συγκεκριμένο σημείο, η συσκευή μπορεί να περιστρέφεται, διευκολύνοντας την κατανομή του σε μεγαλύτερο μέρος του χώρου.  Η λειτουργία αυτή είναι ιδιαίτερα χρήσιμη σε δωμάτια όπου βρίσκονται περισσότερα από ένα άτομα ή όταν επιθυμούμε πιο ομοιόμορφη διάχυση της θερμότητας.  Τρεις επιλογές λειτουργίας και θερμοστάτης  Το αερόθερμο διαθέτει 3 επιλογές λειτουργίας, προσφέροντας δυνατότητα προσαρμογής στις ανάγκες θέρμανσης.  Ο ενσωματωμένος θερμοστάτης επιτρέπει τη ρύθμιση της επιθυμητής θερμοκρασίας, συμβάλλοντας στην πιο άνετη χρήση της συσκευής.  Ψηφιακή οθόνη LED και τηλεχειριστήριο  Η ψηφιακή οθόνη LED, τοποθετημένη στο επάνω μέρος της συσκευής, προσφέρει εύκολη παρακολούθηση των ενδείξεων λειτουργίας.  Το τηλεχειριστήριο επιτρέπει τον χειρισμό του αερόθερμου από απόσταση, χωρίς να χρειάζεται να μετακινείστε κάθε φορά για να αλλάξετε τις ρυθμίσεις.  Χρονοδιακόπτης έως 8 ώρες  Ο ενσωματωμένος χρονοδιακόπτης επιτρέπει τον προγραμματισμό της λειτουργίας της συσκευής για χρονικό διάστημα έως 8 ώρες.  Πρόκειται για μια πρακτική δυνατότητα που διευκολύνει τον έλεγχο του χρόνου λειτουργίας και περιορίζει την ανάγκη χειροκίνητης απενεργοποίησης.  Συστήματα προστασίας  Για μεγαλύτερη ασφάλεια κατά τη χρήση, το αερόθερμο διαθέτει:  Προστασία υπερθέρμανσης, για την αποφυγή επικίνδυνης αύξησης της θερμοκρασίας.  Διακόπτη ασφαλείας, σύμφωνα με τα τεχνικά στοιχεία του κατασκευαστή.  Ηλεκτρική προστασία Κλάσης II, σύμφωνα με την καταχώριση της Eurolamp.  Τεχνικά χαρακτηριστικά  Κατασκευαστής: Eurolamp  Τύπος: Κεραμικό αερόθερμο  Μέγιστη ισχύς: 1500W  Θερμαντικό στοιχείο: Κεραμικό  Επιλογές λειτουργίας: 3  Θερμοστάτης: Ναι  Λειτουργία περιστροφής: Ναι  Τηλεχειριστήριο: Ναι  Ψηφιακή οθόνη LED: Ναι  Χρονοδιακόπτης: Έως 8 ώρες  Προτεινόμενη κάλυψη χώρου: Έως 25 m²  Προστασία υπερθέρμανσης: Ναι  Διακόπτης ασφαλείας: Ναι  Βαθμός προστασίας: IPX0  Κλάση ηλεκτρικής προστασίας: Class II  Τάση λειτουργίας: 220–240V  Συχνότητα: 50/60Hz  Μήκος καλωδίου: 120 cm  Διαστάσεις (Μ × Π × Υ): 15 × 15 × 24 cm  Καθαρό βάρος: 1,2 kg  Υλικό κατασκευής: ABS και πλαστικό  Χρώμα: Μαύρο  Τύπος φις: VDE  Εγγύηση Eurolamp: 2 χρόνια  Οδηγίες ασφαλούς χρήσης  Χρησιμοποιείτε τη συσκευή αποκλειστικά σε στεγνούς εσωτερικούς χώρους.  Μην τη χρησιμοποιείτε μέσα σε μπάνιο ή σε σημεία όπου υπάρχει πιθανότητα επαφής με νερό, καθώς διαθέτει βαθμό προστασίας IPX0.  Τοποθετείτε το αερόθερμο σε σταθερή και επίπεδη επιφάνεια.  Μην καλύπτετε τις εισόδους και εξόδους αέρα.  Διατηρείτε επαρκή απόσταση από κουρτίνες, υφάσματα, έπιπλα και άλλα εύφλεκτα αντικείμενα.  Μην αφήνετε τη συσκευή να λειτουργεί χωρίς επίβλεψη.  Το Eurolamp κεραμικό αερόθερμο 1500W συνδυάζει σύγχρονο σχεδιασμό, ευκολία χειρισμού και χρήσιμες λειτουργίες θέρμανσης. Η περιστροφή, το τηλεχειριστήριο, η οθόνη LED και ο χρονοδιακόπτης το καθιστούν μια ολοκληρωμένη επιλογή για την καθημερινή συμπληρωματική θέρμανση του σπιτιού ή του γραφείου.</Description>
-		<Quantity>59</Quantity>
+		<Quantity>58</Quantity>
 	</product>
 	<product>
 		<ID>799202101</ID>
