@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mywebstore>
-	<created_at>2026-12-28 16:05</created_at>
+	<created_at>2026-12-28 16:44</created_at>
 	<product>
 		<ID>31023</ID>
 		<Barcode>5201261231843</Barcode>
@@ -17,7 +17,7 @@
 		<MPN>0461</MPN>
 		<Weight>2 kg</Weight>
 		<Description>Η ελληνική μπύρα Άλφα είναι μια αυθεντική επιλογή που συνδυάζει παράδοση και ποιότητα. Με έναν ελαφρύ και δροσερό χαρακτήρα, η Άλφα προσφέρει μια μοναδική εμπειρία γεύσης. Το χρώμα της είναι κεχριμπαρένιο και διαφανές, ενώ η περιεκτικότητά της σε αλκοόλ  5%.</Description>
-		<Quantity>195</Quantity>
+		<Quantity>192</Quantity>
 	</product>
 	<product>
 		<ID>310239</ID>
@@ -229,7 +229,7 @@
 		<MPN>0453</MPN>
 		<Weight>3 kg</Weight>
 		<Description>Η μπύρα lager της εταιρείας ΒΑΠ είναι μία μπύρα από βύνες κριθαριού και έχει ανοιχτό χρώμα. Η ζύμωση της πραγματοποιείται σε χαμηλές θερμοκρασίες και η μαγιά υφίσταται καθίζηση. Έχει γεμάτη γεύση.</Description>
-		<Quantity>544</Quantity>
+		<Quantity>541</Quantity>
 	</product>
 	<product>
 		<ID>11011</ID>
@@ -355,7 +355,7 @@
 		<MPN>0307</MPN>
 		<Weight>2 kg</Weight>
 		<Description>Η Κλιάφα Βυσσινάδα είναι μια δροσιστική αναψυκτική από βύσσινα, με φρουτώδη γεύση και αρωματική νότα. Με τον πλούσιο και γλυκό χαρακτήρα των βύσσινων, αποτελεί μια δημοφιλή επιλογή για τους λάτρεις των φρούτων. Ιδανική για να απολαμβάνετε δροσιστικές στιγμές καθ' όλη τη διάρκεια της ημέρας.</Description>
-		<Quantity>115</Quantity>
+		<Quantity>114</Quantity>
 	</product>
 	<product>
 		<ID>11511</ID>
@@ -877,114 +877,6 @@
 		<Quantity>121</Quantity>
 	</product>
 	<product>
-		<ID>12071</ID>
-		<Barcode>5201005011724</Barcode>
-		<Name>Amita Φυσικός Χυμός Πορτοκάλι 1000ml</Name>
-		<Product_Link>https://www.skroutz.gr/s/22695361/Amita-CHymos-Portokali-1000ml.html</Product_Link>
-		<Image_Link>https://c.scdn.gr/images/sku_main_images/022695/22695361/20200407140110_amita_fysikos_chymos_portokali_1000ml.jpeg</Image_Link>
-		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
-		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
-		<VAT>13</VAT>
-		<Price>2.788791975</Price>
-		<Availability>Άμεσα διαθέσιμο</Availability>
-		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Χυμοί</Category_Path>
-		<Manufacturer>AMITA</Manufacturer>
-		<MPN>1137</MPN>
-		<Weight>1 kg</Weight>
-		<Description>Χυμός της εταιρείας Amita από πορτοκάλι το οποίο είναι ο κυριότερος εκπρόσωπος των εσπεριδοειδών και είναι από τα πιο αγαπητά φρούτα στις μεσογειακές χώρες. Είναι πλούσιο σε βιταμίνη C, ενώ χάρη στο φολικό οξύ που περιέχει, βοηθά στο να ξεκινάμε τη μέρα μας με καλή διάθεση. Προέρχεται από εκχύμωση φρέσκων φρούτων και έχει το χρώμα, το άρωμα και τη χαρακτηριστική γεύση των χυμών των φρούτων από τα οποία προέρχεται. Το συγκεκριμένο είδος χυμού αποτελεί την ιδανική επιλογή για να αντικαταστήσει τον φρεσκοστυμμένο φυσικό χυμό, αφού η διαδικασία του στυψίματος δεν είναι πάντα εύκολη. Μπορείτε να τον καταναλώσετε οποιαδήποτε στιγμή της μέρας και θα συμβάλλει στην πρόληψη των πολύτιμων συστατικών που χρειάζεται το σώμα, ενώ παράλληλα παρέχει σωστή ενυδάτωση.</Description>
-		<Quantity>0</Quantity>
-	</product>
-	<product>
-		<ID>12072</ID>
-		<Barcode>5201005011687</Barcode>
-		<Name>AMITA ΦΡΟΥΤΟΠΟΤΟ ΡΟΔΑΚΙΝΟ  1 Lit</Name>
-		<Product_Link>https://www.skroutz.gr/s/22686699/Amita-Froutopoto-Rodakino-1000ml.html</Product_Link>
-		<Image_Link>https://c.scdn.gr/images/sku_main_images/022686/22686699/20200407100926_amita_rodakino_1000ml.jpeg</Image_Link>
-		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
-		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
-		<VAT>13</VAT>
-		<Price>2.1315684375</Price>
-		<Availability>Άμεσα διαθέσιμο</Availability>
-		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Χυμοί</Category_Path>
-		<Manufacturer>AMITA</Manufacturer>
-		<MPN>1138</MPN>
-		<Weight>1 kg</Weight>
-		<Description>Φρουτοποτό Amita με γεύση ροδάκινο σε ειδική συσκευασία Tetra Pak, χωρίς συντηρητικά.</Description>
-		<Quantity>0</Quantity>
-	</product>
-	<product>
-		<ID>12073</ID>
-		<Barcode>5201005174153</Barcode>
-		<Name>AMITA ΦΡΟΥΤΟΠΟΤΟ ΠΟΡΤΟΚΑΛΙ-ΜΗΛΟ-ΒΕΡΥΚΟΚΟ  1 Lit</Name>
-		<Product_Link>https://www.skroutz.gr/s/22695083/Amita-Froutopoto-Portokali-Milo-Verikoko-1000ml.html</Product_Link>
-		<Image_Link>https://c.scdn.gr/images/sku_main_images/022695/22695083/20220216104137_amita_froutopoto_portokali_milo_verikoko_1000ml.jpeg</Image_Link>
-		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
-		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
-		<VAT>13</VAT>
-		<Price>1.49958556875</Price>
-		<Availability>Άμεσα διαθέσιμο</Availability>
-		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Χυμοί</Category_Path>
-		<Manufacturer>AMITA</Manufacturer>
-		<MPN>1139</MPN>
-		<Weight>1 kg</Weight>
-		<Description>Φρουτοποτό Amita με γεύση πορτοκάλι, βερίκοκο και μήλο σε ειδική συσκευασία Tetra Pak, χωρίς συντηρητικά.</Description>
-		<Quantity>0</Quantity>
-	</product>
-	<product>
-		<ID>12074</ID>
-		<Barcode>5201005001480</Barcode>
-		<Name>AMITA ΦΡΟΥΤΟΠΟΤΟ ΜΠΑΝΑΝΑ  1 Lit</Name>
-		<Product_Link>https://www.skroutz.gr/s/22687506/Amita-Froutopoto-Mpanana-1000ml.html</Product_Link>
-		<Image_Link>https://b.scdn.gr/images/sku_main_images/022687/22687506/20201118105909_amita_froutopoto_mpanana_1000ml.jpeg</Image_Link>
-		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
-		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
-		<VAT>13</VAT>
-		<Price>2.1315684375</Price>
-		<Availability>Άμεσα διαθέσιμο</Availability>
-		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Χυμοί</Category_Path>
-		<Manufacturer>AMITA</Manufacturer>
-		<MPN>1140</MPN>
-		<Weight>1 kg</Weight>
-		<Description>Φρουτοποτό Amita με γεύση μπανάνα σε ειδική συσκευασία Tetra Pak, χωρίς συντηρητικά.</Description>
-		<Quantity>0</Quantity>
-	</product>
-	<product>
-		<ID>12075</ID>
-		<Barcode>5201005004443</Barcode>
-		<Name>AMITA ΦΥΣΙΚΟΣ ΧΥΜΟΣ MOTION  1 Lit</Name>
-		<Product_Link>https://www.skroutz.gr/s/50299686/Amita-Amita-Fysikos-CHymos-Motion-1lt.html</Product_Link>
-		<Image_Link>https://a.scdn.gr/images/sku_main_images/050299/50299686/20240206221332_amita_amita_fysikos_chymos_motion_1lt.jpeg</Image_Link>
-		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
-		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
-		<VAT>13</VAT>
-		<Price>2.788791975</Price>
-		<Availability>Άμεσα διαθέσιμο</Availability>
-		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Χυμοί</Category_Path>
-		<Manufacturer>AMITA</Manufacturer>
-		<MPN>1141</MPN>
-		<Weight>1 kg</Weight>
-		<Description>Φρουτοποτό Amita με 9 φρούτα και 7 βιταμίνες με γεύση μήλου, πορτοκαλιού, ροδάκινου, σταφυλιού, ανανά, γκρέιπφρουτ, ακτινίδιου, πάσιον και μάγκο από συμπυκνωμένους χυμούς.</Description>
-		<Quantity>0</Quantity>
-	</product>
-	<product>
-		<ID>12078</ID>
-		<Barcode>5201005011465</Barcode>
-		<Name>AMITA ΦΡΟΥΤΟΠΟΤΟ ΒΥΣΣΙΝΟ  1 Lit</Name>
-		<Product_Link>https://www.skroutz.gr/s/22686889/Amita-Froutopoto-Vyssino-1000ml.html</Product_Link>
-		<Image_Link>https://b.scdn.gr/images/sku_main_images/022686/22686889/20220216104622_amita_froutopoto_vyssino_1000ml.jpeg</Image_Link>
-		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
-		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
-		<VAT>13</VAT>
-		<Price>2.1315684375</Price>
-		<Availability>Άμεσα διαθέσιμο</Availability>
-		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Χυμοί</Category_Path>
-		<Manufacturer>AMITA</Manufacturer>
-		<MPN>1142</MPN>
-		<Weight>1 kg</Weight>
-		<Description>Φρουτοποτό Amita με γεύση βύσσινο σε ειδική συσκευασία Tetra Pak, χωρίς συντηρητικά.</Description>
-		<Quantity>0</Quantity>
-	</product>
-	<product>
 		<ID>13011</ID>
 		<Barcode>5201946910353</Barcode>
 		<Name>Βίκος Cola με Ανθρακικό 6x1500ml</Name>
@@ -993,7 +885,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>13</VAT>
-		<Price>8.64</Price>
+		<Price>8.85</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Αναψυκτικά</Category_Path>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
@@ -1011,7 +903,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>13</VAT>
-		<Price>7.49</Price>
+		<Price>7.88</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Αναψυκτικά</Category_Path>
 		<Manufacturer>Βίκος</Manufacturer>
@@ -1045,7 +937,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>6ΑΔΑ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>13</VAT>
-		<Price>3.012532992</Price>
+		<Price>2.88</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Αναψυκτικά</Category_Path>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
@@ -1063,7 +955,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>6ΑΔΑ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>13</VAT>
-		<Price>3.012532992</Price>
+		<Price>2.88</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Αναψυκτικά</Category_Path>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
@@ -1081,7 +973,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>6ΑΔΑ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>13</VAT>
-		<Price>3.012532992</Price>
+		<Price>2.88</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Αναψυκτικά</Category_Path>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
@@ -1099,14 +991,14 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>6ΑΔΑ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>13</VAT>
-		<Price>3.012532992</Price>
+		<Price>2.88</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Αναψυκτικά</Category_Path>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>0306</MPN>
 		<Weight>2 kg</Weight>
 		<Description>Με διακριτικές νότες φρέσκου λεμονιού στο άρωμα και τη γεύση της, φυσικό μεταλλικό νερό και προσθήκη φυσικού διοξειδίου πηγής, η Βίκος Γκαζόζα ξυπνά τις αισθήσεις. Γεύσου τη διαφορά, με την αποκλειστική συνταγή μας που δίνει μια νέα διάσταση στην κλασική γεύση της γκαζόζας.</Description>
-		<Quantity>599</Quantity>
+		<Quantity>596</Quantity>
 	</product>
 	<product>
 		<ID>13033</ID>
@@ -1117,14 +1009,14 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>6ΑΔΑ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>13</VAT>
-		<Price>1.99831355136</Price>
+		<Price>1.91</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Αναψυκτικά</Category_Path>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>0340</MPN>
 		<Weight>2 kg</Weight>
 		<Description>Ανακάλυψε την ανάλαφρη δροσιά του φυσικού μεταλλικού νερού με κάθε γουλιά της εκρηκτικής Βίκος Σόδας. Η σύνθεσή της εξασφαλίζει χωνευτικές ιδιότητες και μοναδική γεύση, χαρακτηριστικά που την καθιστούν ιδανική για αναζωογόνηση μετά τα γεύματα.</Description>
-		<Quantity>468</Quantity>
+		<Quantity>465</Quantity>
 	</product>
 	<product>
 		<ID>13034</ID>
@@ -1135,7 +1027,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>6ΑΔΑ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>13</VAT>
-		<Price>3.42424583424</Price>
+		<Price>3.27</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Αναψυκτικά</Category_Path>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
@@ -1153,7 +1045,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>6ΑΔΑ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>13</VAT>
-		<Price>3.42424583424</Price>
+		<Price>3.27</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Αναψυκτικά</Category_Path>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
@@ -1171,7 +1063,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>6ΑΔΑ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>13</VAT>
-		<Price>3.42424583424</Price>
+		<Price>3.27</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Αναψυκτικά</Category_Path>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
@@ -1189,7 +1081,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>6ΑΔΑ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>13</VAT>
-		<Price>3.012532992</Price>
+		<Price>2.88</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Αναψυκτικά</Category_Path>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
@@ -1207,7 +1099,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>6ΑΔΑ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>13</VAT>
-		<Price>3.012532992</Price>
+		<Price>2.88</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Αναψυκτικά</Category_Path>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
@@ -1225,7 +1117,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>6ΑΔΑ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>13</VAT>
-		<Price>4.428423498240001</Price>
+		<Price>4.23</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Αναψυκτικά</Category_Path>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
@@ -1243,7 +1135,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>6ΑΔΑ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>13</VAT>
-		<Price>4.354668380160001</Price>
+		<Price>4.21</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Ποτά &amp; Αξεσουάρ Ποτών &gt; Αναψυκτικά</Category_Path>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
@@ -1464,7 +1356,7 @@
 		<MPN>0977</MPN>
 		<Weight>0.2 kg</Weight>
 		<Description>Φυσικός χυμός πορτοκάλι από συμπυκνωμένο φυσικό χυμό πορτοκαλιού που περιέχει βιταμίνη C.</Description>
-		<Quantity>1074</Quantity>
+		<Quantity>1047</Quantity>
 	</product>
 	<product>
 		<ID>17052</ID>
@@ -1554,7 +1446,7 @@
 		<MPN>0000</MPN>
 		<Weight>0.2 kg</Weight>
 		<Description>Φυσικός χυμός βύσσινο από συμπυκνωμένο φυσικό χυμό βύσσινο.</Description>
-		<Quantity>1185</Quantity>
+		<Quantity>1131</Quantity>
 	</product>
 	<product>
 		<ID>17071</ID>
@@ -2028,7 +1920,7 @@
 		<Manufacturer>Ξυνό Νερό</Manufacturer>
 		<MPN>9109251</MPN>
 		<Description>Ξινό Νερό!! Ιδιαίτερα δημοφιλές και γνωστό για τις ευεργετικές ιδιοτητές του!! ✔Σύμφωνα με τη παράδοση το Ξινό Νερό ήταν γνωστό από την αρχαιότητα, όχι μόνο για την όξινή του γεύση αλλά και για τις Θεραπευτικές του ιδιότητες. 👉🏻Από την ομώνυμη πηγή που βρίσκεται σε υψόμετρο 650 μέτρων στη Τοπική Κοινότητα Ξινού Νερού του Δήμου Αμυνταίου, ένα φυσικό μεταλλικό νερό με μοναδικές ιδιότητες. ❇️Το Ξινό Νερό, είναι ένα φυσικό ανθρακούχο νερό. Αυτό σημαίνει ότι η περιεκτικότητα σε διοξείδιο του άνθρακα μέσα στην φιάλη, είναι η ίδια με εκείνη που προέρχεται από την πηγή, χωρίς επιπλέον προσθήκη. ✅Η χαμηλή περιεκτικότητα του Ξινού Νερού σε νάτριο το καθιστά ιδανικό για εκείνους που ακολουθούν δίαιτα φτωχή σε νάτριο.</Description>
-		<Quantity>454</Quantity>
+		<Quantity>442</Quantity>
 	</product>
 	<product>
 		<ID>400011</ID>
@@ -3545,7 +3437,7 @@
 		<Manufacturer>Nico Lazaridi</Manufacturer>
 		<MPN>1527003</MPN>
 		<Description>Ντάμα Κούπα με λαμπερό λευκοκίτρινο χρώμα. Ευγενική μύτη που χαρακτηρίζεται από λευκόσαρκα φρούτα και διακριτικά αρώματα ανοιξιάτικων λουλουδιών. Φίνα δομή και ιδιαίτερος χαρακτήρας που εκπλήσσουν ευχάριστα. Δροσερή αρωματική επίγευση.  Σερβίρεται στους 8-12˚C.   Τύπος: Λευκός Ξηρός Οίνος  Κατηγορία: Προστατευόμενη Γεωγραφική Ένδειξη Μακεδονίας  Ποικιλίες: Pοδίτης, Μοσχάτο, Aσύρτικο, Chardonnay και Ugni blanc.  Καλλιέργεια: Γραμμικοί αμπελώνες εγκατεστημένοι σε μέσης σύστασης εδάφη.  Ημερομηνία τρύγου: Αρχές Σεπτεμβρίου.  Οινοποίηση–Ωρίμανση: Κλασσική λευκή οινοποίηση σε χαμηλή θερμοκρασία.  Οινολογικές Αναλύσεις: Αλκοολικός τίτλος: 12% Ολική Οξύτητα: 5,4g/l Ανάγοντα σάκχαρα : 2,00g/l pH: 3.45  Οργανοληπτικά Χαρακτηριστικά: Λαμπερό λευκοκίτρινο χρώμα. Ευγενική μύτη που χαρακτηρίζεται από λευκόσαρκα φρούτα και διακριτικά αρώματα ανοιξιάτικων λουλουδιών. Φίνα δομή και ιδιαίτερος χαρακτήρας που εκπλήσσουν ευχάριστα. Δροσερή αρωματική επίγευση.  Φύλαξη–Παλαίωση: Πίνεται ευχάριστα για τα επόμενα 2 χρόνια από τον τρύγο.  Γευστικό ταίριασμα: Σερβίρεται στους 8-10°C, συνοδεύοντας ευχάριστα πιάτα Μεσογειακής κουζίνας, ψάρια, θαλασσινά, ζυμαρικά και πράσινες σαλάτες.</Description>
-		<Quantity>24</Quantity>
+		<Quantity>25</Quantity>
 	</product>
 	<product>
 		<ID>47106121</ID>
@@ -3993,7 +3885,7 @@
 		<Manufacturer>ΤΥΡΝΑΒΟΥ</Manufacturer>
 		<MPN>101122003</MPN>
 		<Description>Ρόδοινος από Μοσχάτο με εκρηκτικά αρώματα τριαντάφυλλου και ρόδων, ευγενικό άγγιγμα των σακχάρων και ισορροπημένο στη γεύση με μακρύ τελείωμα που ολοκληρώνει το εκπληκτικό σύνολο.</Description>
-		<Quantity>23</Quantity>
+		<Quantity>24</Quantity>
 	</product>
 	<product>
 		<ID>47952</ID>
@@ -4011,7 +3903,7 @@
 		<MPN>1159</MPN>
 		<Weight>0.8 kg</Weight>
 		<Description>Ρόδοινος από Μοσχάτο Αμβούργου με φωτεινό ροδί χρώμα, έντονα αρωματικός χαρακτήρας που ελευθερώνει μυρωδιές τριαντάφυλλου, ευγενική μύτη, πικάντικη γεύση και απαλή επίγευση.</Description>
-		<Quantity>29</Quantity>
+		<Quantity>31</Quantity>
 	</product>
 	<product>
 		<ID>47990111</ID>
@@ -12528,7 +12420,7 @@
 		<Manufacturer>GOLD STAR</Manufacturer>
 		<MPN>0998</MPN>
 		<Description>Πλαστικά μανταλάκια μεγάλης αντοχής για να απλώσετε τα φρεσκοπλυμένα σας ρούχα.</Description>
-		<Quantity>322</Quantity>
+		<Quantity>308</Quantity>
 	</product>
 	<product>
 		<ID>76201101</ID>
@@ -12562,7 +12454,7 @@
 		<Manufacturer>SIDIRELA</Manufacturer>
 		<MPN>E-2495</MPN>
 		<Description>Τεράστιο και ανθεκτικό μανταλάκι πολλαπλών χρήσεων. Για άπλωμα ογκωδών αντικειμένων, για την παραλία, κτλπ.</Description>
-		<Quantity>50</Quantity>
+		<Quantity>48</Quantity>
 	</product>
 	<product>
 		<ID>762020110</ID>
@@ -13062,7 +12954,7 @@
 		<Manufacturer>SIDIRELA</Manufacturer>
 		<MPN>Ε-2728</MPN>
 		<Description>Το μαχαίρι γενικής χρήσης της εταιρείας Sidirela με λεπίδα μήκους 12cm είναι ιδανικό για τις καθημερινές σας εργασίες στην κουζίνα. Είτε πρόκειται για κοπή κρεμμυδιών, είτε για αρωματικά και λαχανικά, η ευχρηστία του το καθιστά απαραίτητο εργαλείο για κάθε μάγειρα. Η λεπίδα του είναι κατασκευασμένη από ανοξείδωτο ατσάλι, το οποίο εξασφαλίζει αντοχή στη διαβροχή και μακροχρόνια χρήση. Η στιβαρή κατασκευή του ειδικά σχεδιασμένη για να ανταγωνίζεται τις απαιτήσεις της κουζίνας, κάνει αυτό το μαχαίρι ιδανικό για να επιτυγχάνετε λεπτομέρειες και ακρίβεια σε κάθε παρασκευή.  Αυτό το σετ περιλαμβάνει 6 τεμάχια μαχαιριών Κατασκευασμένο από ανοξείδωτο ατσάλι Για γενική χρήση στην κουζίνα Μήκος λεπίδας 12cm</Description>
-		<Quantity>148</Quantity>
+		<Quantity>147</Quantity>
 	</product>
 	<product>
 		<ID>762205011</ID>
@@ -18862,7 +18754,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>10.5250039515</Price>
+		<Price>13.25</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Πατάκια Εισόδου Χαλιά</Category_Path>
 		<Manufacturer>SIDIRELA</Manufacturer>
@@ -18879,7 +18771,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>19.811772144</Price>
+		<Price>24.15</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Πατάκια Εισόδου Χαλιά</Category_Path>
 		<Manufacturer>SIDIRELA</Manufacturer>
@@ -18896,7 +18788,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>24.76471518</Price>
+		<Price>28.73</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος&gt;Πατάκια Εισόδου Χαλιά</Category_Path>
 		<Manufacturer>SIDIRELA</Manufacturer>
@@ -22755,7 +22647,7 @@
 		<Manufacturer>THIREA</Manufacturer>
 		<MPN>1479</MPN>
 		<Description>Ύψος: 180 cm    Διάμετρος: 90 cm    Τύπος Φυλλώματος: PVC    Τοποθέτηση κλαδιών: Autobranch    Βάση: ΜεταλλικήΟι χρήστες που το έχουν αγοράσει το ξεχωρίζουν κυρίως γιατί είναι όπως φαίνεται στη φωτογραφία και αξίζει τα χρήματά του.</Description>
-		<Quantity>14</Quantity>
+		<Quantity>15</Quantity>
 	</product>
 	<product>
 		<ID>796700210</ID>
@@ -23954,7 +23846,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>49.99</Price>
+		<Price>56.95</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Συσκευές Μαγειρέματος &gt; Air Fryers</Category_Path>
 		<Manufacturer>Esperanza</Manufacturer>
@@ -24169,7 +24061,7 @@
 		<Manufacturer>Esperanza</Manufacturer>
 		<MPN>EKE001</MPN>
 		<Description>Ο ηλεκτρικός βραστήρας, από την εταιρία Esperanza, μπορεί να βράσει, αυγά, γρήγορα και εύκολα. Διαθέτει 7 θέσεις για το βράσιμο των αυγών, χωρίς να χρειάζεται παρακολούθηση.  7 θέσεις για βράσιμο αυγών Διάφανο καπάκι Ενδεικτική λυχνία λειτουργίας Κουμπί ON / OFF Αυτόματη απενεργοποίηση όταν τα αυγά είναι έτοιμα Τροφοδοσία: 230 V, 50 Hz Κατανάλωση ισχύος: 350 W Μήκος καλωδίου τροφοδοσίας: 55 cm</Description>
-		<Quantity>15</Quantity>
+		<Quantity>14</Quantity>
 	</product>
 	<product>
 		<ID>799175101</ID>
@@ -24606,7 +24498,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>19.98</Price>
+		<Price>23.15</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Οικιακοί Ανεμιστήρες &gt; Ανεμιστήρες</Category_Path>
 		<Manufacturer>Eurolamp</Manufacturer>
@@ -24624,7 +24516,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>6.51</Price>
+		<Price>7.92</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Οικιακοί Ανεμιστήρες &gt; Ανεμιστήρες</Category_Path>
 		<Manufacturer>Eurolamp</Manufacturer>
@@ -24642,7 +24534,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>13.43</Price>
+		<Price>15.77</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Οικιακοί Ανεμιστήρες &gt; Ανεμιστήρες</Category_Path>
 		<Manufacturer>Eurolamp</Manufacturer>
@@ -24659,7 +24551,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>41.89157656791001</Price>
+		<Price>41.89</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Οικιακοί Ανεμιστήρες &gt; Ανεμιστήρες</Category_Path>
 		<Manufacturer>Eurolamp</Manufacturer>
@@ -24677,7 +24569,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>17.31141153</Price>
+		<Price>22.26</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Οικιακοί Ανεμιστήρες &gt; Ανεμιστήρες</Category_Path>
 		<Manufacturer>Eurolamp</Manufacturer>
@@ -24694,7 +24586,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>37.25634591</Price>
+		<Price>37.74</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Οικιακοί Ανεμιστήρες &gt; Ανεμιστήρες</Category_Path>
 		<Manufacturer>EUROLAMP</Manufacturer>
@@ -24712,7 +24604,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>48.99</Price>
+		<Price>55.95</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Οικιακοί Ανεμιστήρες &gt; Ανεμιστήρες</Category_Path>
 		<Manufacturer>Eurolamp</Manufacturer>
@@ -24730,7 +24622,7 @@
 		<ΣΥΣΚΕΥΑΣΙΑ>ΤΕΜΑΧΙΟ</ΣΥΣΚΕΥΑΣΙΑ>
 		<ΤΕΜΑΧΙΑ>1</ΤΕΜΑΧΙΑ>
 		<VAT>24</VAT>
-		<Price>23.39</Price>
+		<Price>26.58</Price>
 		<Availability>Άμεσα διαθέσιμο</Availability>
 		<Category_Path>Σπίτι - Κήπος &gt; Οικιακοί Ανεμιστήρες &gt; Ανεμιστήρες</Category_Path>
 		<Manufacturer>Eurolamp</Manufacturer>
@@ -27504,7 +27396,7 @@
 		<MPN>1021</MPN>
 		<Weight>20 kg</Weight>
 		<Description>Πλήρης τροφή συντήρησης με γεύση κοτόπουλο για όλους τους τύπους σκύλων. Υψηλή περιεκτικότητα σε βιταμίνες, ιχνοστοιχεία και μεταλλικά άλατα. Κατάλληλη για ενήλικους σκύλους.</Description>
-		<Quantity>999</Quantity>
+		<Quantity>997</Quantity>
 	</product>
 	<product>
 		<ID>99002</ID>
